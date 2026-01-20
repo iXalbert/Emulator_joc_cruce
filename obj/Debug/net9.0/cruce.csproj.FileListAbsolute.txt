@@ -1,0 +1,14 @@
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/bin/Debug/net9.0/cruce
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/bin/Debug/net9.0/cruce.deps.json
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/bin/Debug/net9.0/cruce.runtimeconfig.json
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/bin/Debug/net9.0/cruce.dll
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/bin/Debug/net9.0/cruce.pdb
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/cruce.GeneratedMSBuildEditorConfig.editorconfig
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/cruce.AssemblyInfoInputs.cache
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/cruce.AssemblyInfo.cs
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/cruce.csproj.CoreCompileInputs.cache
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/cruce.dll
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/refint/cruce.dll
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/cruce.pdb
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/cruce.genruntimeconfig.cache
+/Users/albertrosca/Desktop/Facultate /AN3/SEM1/CFLP2/o_idee_proiect/obj/Debug/net9.0/ref/cruce.dll
